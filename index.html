@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amit Giri Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(135deg, #00072D, #1b1f3a);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+    .purple { color: #8F54C9; }
+    .text-gray { color: #aaa; }
+    hr {
+      border: 0; height: 1.5px; background: linear-gradient(90deg,#8F54C9,#fff);
+      margin: 60px auto; width: 80%;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 50px;
+      background-color: rgba(14,24,55,0.9); backdrop-filter: blur(5px);
+      position: sticky; top: 0; z-index: 1000;
+    }
+    nav .left { font-size: 1.5rem; font-weight: bold; color: #8F54C9; }
+    nav ul { display: flex; gap: 30px; }
+    nav ul li { list-style: none; }
+    nav ul li a {
+      color: white; text-decoration: none; font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover { color: #8F54C9; }
+
+    /* Hero */
+    .firstSection {
+      display: flex; justify-content: space-around; align-items: center;
+      padding: 120px 50px;
+    }
+    .firstSection > div { width: 40%; }
+    .leftSection { font-size: 2.5rem; line-height: 1.4; }
+    .leftSection .buttons { margin-top: 30px; }
+    .btn {
+      padding: 12px 25px; margin-right: 15px;
+      background: linear-gradient(135deg, #8F54C9, #5b2b90);
+      border: none; border-radius: 8px; color: white; font-weight: bold;
+      cursor: pointer; transition: transform 0.2s ease, background 0.3s;
+    }
+    .btn:hover { transform: scale(1.05); background: linear-gradient(135deg, #5b2b90, #8F54C9); }
+    .rightSection img {
+      width: 350px; border-radius: 50%; border: 4px solid #8F54C9;
+      box-shadow: 0 0 20px rgba(143,84,201,0.6);
+    }
+
+    /* Sections */
+    .section-wrapper {
+      max-width: 80vw; margin: auto; padding: 50px 0;
+      text-align: center;
+    }
+    .section-wrapper h1 { font-size: 2.2rem; margin-bottom: 20px; }
+
+    /* Experience Timeline */
+    .secondSection .box {
+      display: flex; justify-content: center; gap: 150px;
+      margin-top: 60px; position: relative;
+    }
+    .vertical {
+      display: flex; flex-direction: column; align-items: center;
+      max-width: 220px; position: relative;
+    }
+    .vertical img {
+      width: 60px; height: 60px; object-fit: contain;
+      border-radius: 50%; margin-bottom: 15px;
+      border: 2px solid #8F54C9;
+    }
+    .vertical-title { font-size: 1.1rem; font-weight: bold; margin: 5px 0; }
+    .vertical-desc { font-size: 0.9rem; color: #aaa; }
+
+    /* Cards (Projects & Certificates) */
+    .card-list {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px; margin-top: 30px;
+    }
+    .card {
+      background: #0E1837; padding: 25px; border-radius: 15px;
+      border: 1px solid #8F54C9;
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: left;
+    }
+    .card:hover {
+      transform: translateY(-8px); box-shadow: 0 8px 20px rgba(143,84,201,0.4);
+    }
+    .card img {
+      width: 50px; margin-bottom: 15px;
+    }
+    .card h3 { color: #8F54C9; margin-bottom: 10px; }
+    .card ul { margin-top: 10px; padding-left: 20px; font-size: 0.9rem; color: #ccc; }
+
+    /* Contact */
+    .contactSection { text-align: center; }
+    .contactSection p { margin: 10px 0; font-size: 1.1rem; }
+    .contactSection a { color: #8F54C9; text-decoration: none; font-weight: bold; }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 20px; background-color: #0E1837;
+      margin-top: 40px; color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="left">Amit's Portfolio</div>
+      <div class="right">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="firstSection">
+      <div class="leftSection">
+        Hi, I'm <span class="purple">Amit Giri</span> 👋
+        <div>a Passionate</div>
+        <span id="element"></span>
+        <div class="buttons">
+          <a href="Amit resume1.pdf" download><button class="btn">Download Resume</button></a>
+          <a href="https://github.com/" target="_blank"><button class="btn">GitHub</button></a>
+        </div>
+      </div>
+      <div class="rightSection">
+        <img src="OIP (1).jpeg" alt="Amit Giri">
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Work Experience -->
+    <section id="experience" class="section-wrapper secondSection">
+      <span class="text-gray">What I have done so far</span>
+      <h1>Work Experience</h1>
+      <div class="box">
+        <div class="vertical">
+          <img src="OIP.jpeg" alt="Experience">
+          <div class="vertical-title">Technical Head (2023)</div>
+          <div class="vertical-desc">
+            Managed and operated computer systems for student records & attendance.  
+            Streamlined processes by leveraging technology in school operations.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Projects -->
+    <section id="projects" class="section-wrapper">
+      <span class="text-gray">Some of my work</span>
+      <h1>Projects</h1>
+      <div class="card-list">
+        <div class="card">
+          <img src="grammar.jpeg" alt="Grammar App">
+          <h3>Grammar and Spelling App</h3>
+          <p><strong>Tech:</strong> Python, Flask, Streamlit, SymSpell</p>
+          <p>A web app to detect and correct grammar & spelling in real time.</p>
+          <ul>
+            <li>Backend instantly corrects grammar, spelling, and punctuation.</li>
+            <li>SymSpell with custom dictionary for high-speed corrections.</li>
+            <li>Optimized code for scalability & modular deployment.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <img src="portfolio.jpeg" alt="Portfolio Website">
+          <h3>Portfolio Website</h3>
+          <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+          <p>Responsive portfolio showcasing my web development projects.</p>
+          <ul>
+            <li>Interactive navigation & smooth UI features.</li>
+            <li>Clean design with accessibility compliance.</li>
+            <li>Optimized for performance across devices.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Certificates -->
+    <section id="certificates" class="section-wrapper">
+      <span class="text-gray">What I achieved</span>
+      <h1>Certificates</h1>
+      <div class="card-list">
+        <div class="card">
+          <img src="mongodb.jpeg" alt="MongoDB">
+          <h3>MongoDB</h3>
+          <p>Issued by MongoDB</p>
+        </div>
+        <div class="card">
+          <img src="cybersecurity.jpeg" alt="Cybersecurity">
+          <h3>CyberSecurity</h3>
+          <p>Issued by Netacad</p>
+        </div>
+        <div class="card">
+      <img src="fullstack.jpeg" alt="GeeksforGeeks">
+      <h3>Full Stack Bootcamp</h3>
+      <p>Issued by GeeksforGeeks</p>
+    </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Contact -->
+    <section id="contact" class="section-wrapper contactSection">
+      <span class="text-gray">Get in Touch</span>
+      <h1>Contact Me</h1>
+      <p>Email: <a href="mailto:agiri3481@gmail.com">agiri3481@gmail.com</a></p>
+      <p>Phone: <a href="tel:+916397973079">+91 6397973079</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/amit-giri-780048224" target="_blank">linkedin.com/in/amit-giri-780048224</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright &#169; amitportfolio.com | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'DevOps Enthusiast', 'Problem Solver', 'Tech Learner'],
+      typeSpeed: 50,
+      loop: true
+    });
+  </script>
+</body>
+</html>
